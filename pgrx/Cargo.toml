@@ -41,6 +41,7 @@ no-schema-generation = ["pgrx-macros/no-schema-generation", "pgrx-sql-entity-gra
 unsafe-postgres = []     # when trying to compile against something that looks like Postgres but claims to be different
 nightly = []    # For features and functionality which require nightly Rust - for example, std::mem::allocator.
 
+yb-pg15 = ["pgrx-pg-sys/yb-pg15"]
 [package.metadata.docs.rs]
 features = ["pg14", "cshim"]
 no-default-features = true

@@ -51,3 +51,11 @@ mod seal {
 #[cfg(target_os = "linux")]
 #[link(name = "resolv")]
 unsafe extern "C" {}
+
+/// YugabyteDB compatibility: YSQL is multi-threaded, so the process-global
+/// `CurrentMemoryContext` is a thread-local `YbCurrentMemoryContext` on that fork. One
+/// crate-root alias covers every site pgrx names the upstream symbol.
+///
+/// Inert without the `yb-pg15` feature: this file is byte-identical to upstream unless it is on.
+#[cfg(feature = "yb-pg15")]
+pub use crate::YbCurrentMemoryContext as CurrentMemoryContext;
