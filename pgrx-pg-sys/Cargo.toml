@@ -33,6 +33,7 @@ pg17 = []
 pg18 = []
 pg19 = []
 cshim = []
+yb-pg15 = []
 
 [package.metadata.docs.rs]
 features = ["pg14", "cshim"]

@@ -759,6 +759,8 @@ impl<'a> From<&'a BackgroundWorkerBuilder> for pg_sys::BackgroundWorker {
             bgw_main_arg: builder.bgw_main_arg,
             bgw_extra: RpgffiChar128::from(&builder.bgw_extra[..]).0,
             bgw_notify_pid: builder.bgw_notify_pid,
+            #[cfg(feature = "yb-pg15")]
+            bgw_oom_score_adj: unsafe { ::core::mem::zeroed() },
         }
     }
 }

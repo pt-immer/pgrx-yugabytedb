@@ -181,6 +181,9 @@ mod internal {
                 build_callback,
                 build_callback_state as *mut std::os::raw::c_void,
                 std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] None,
             );
         }
     }
@@ -217,6 +220,9 @@ mod internal {
                 build_callback,
                 build_callback_state as *mut std::os::raw::c_void,
                 std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] None,
             );
         }
     }
@@ -253,6 +259,9 @@ mod internal {
                 build_callback,
                 build_callback_state as *mut std::os::raw::c_void,
                 std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] None,
             );
         }
     }
@@ -289,6 +298,9 @@ mod internal {
                 build_callback,
                 build_callback_state as *mut std::os::raw::c_void,
                 std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] None,
             );
         }
     }
@@ -325,6 +337,9 @@ mod internal {
                 build_callback,
                 build_callback_state as *mut std::os::raw::c_void,
                 std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] None,
             );
         }
     }
@@ -361,6 +376,9 @@ mod internal {
                 build_callback,
                 build_callback_state as *mut std::os::raw::c_void,
                 std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] None,
             );
         }
     }
@@ -413,6 +431,9 @@ mod internal {
                 build_callback,
                 build_callback_state as *mut std::os::raw::c_void,
                 std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] std::ptr::null_mut(),
+                #[cfg(feature = "yb-pg15")] None,
             );
         }
     }
