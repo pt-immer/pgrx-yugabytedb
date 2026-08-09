@@ -64,8 +64,13 @@ exclusive with each other; `yb-pg15` composes with whichever you pick. YugabyteD
 Validated means: the extension built against that YugabyteDB image's own headers, loaded, and
 behaved **byte-identically to stock PostgreSQL 15** under a full test suite — not merely compiled.
 
+This table is maintained here, at the branch tip. A tag is a snapshot of the code, and a tag
+cannot honestly carry its own validation result: the run that earns the word happens after the
+tag exists.
+
 | tag | upstream pgrx | YugabyteDB | image digest | status |
 |---|---|---|---|---|
+| `v0.19.2-yb.1` | `v0.19.2` | `2025.2.5.1-b1` (`PostgreSQL 15.12-YB`) | `sha256:640d29f1…c952b` | validated |
 | `v0.19.1-yb.1` | `v0.19.1` | `2025.2.5.1-b1` (`PostgreSQL 15.12-YB`) | `sha256:640d29f1…c952b` | validated |
 
 ## When a new YugabyteDB release lands
